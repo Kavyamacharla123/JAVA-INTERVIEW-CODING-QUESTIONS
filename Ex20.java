@@ -1,3 +1,4 @@
+//finding first and second max
 public class Ex20 {
     public static void main(String[] args) {
         int[] arr={4,6,12,89,45,34};
@@ -13,7 +14,7 @@ public class Ex20 {
         else if(ele>smax&&ele!=fmax){
             smax=ele;
         }
-
+ 
        }
         // for(int i=1;i<arr.length;i++) {
         // //int i=0;
